@@ -1,16 +1,8 @@
-<<<<<<< HEAD
 pandas
 numpy
 scikit-learn
 xgboost
 matplotlib
 streamlit
-=======
-pandas
-numpy
-scikit-learn
-xgboost
-matplotlib
-streamlit
->>>>>>> 5816e6eb7dc7e2cc50d4d3bda6f2f55a789ab3a0
 joblib
+altair
