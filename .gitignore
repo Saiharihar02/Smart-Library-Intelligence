@@ -1,0 +1,25 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+.venv*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+
+# Secrets
+.env
+
+.venv/
+venv/
+env/
+.venv*.zip
+__pycache__/
+*.pyc
+.DS_Store
+.env
